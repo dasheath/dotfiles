@@ -9,6 +9,7 @@
     direnv
     tmux
     uv # python tooling
+    clang # required for rust cargo
     
     # Yeah
     neovim
