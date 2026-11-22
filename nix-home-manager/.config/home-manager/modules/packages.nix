@@ -11,6 +11,10 @@
     uv # python tooling
     clang # required for rust cargo
     
+    # Devenv is a neat option for dev shells & project deps
+    # See devenv.sh/getting-started/
+    devenv
+
     # Yeah
     neovim
     
