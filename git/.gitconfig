@@ -3,6 +3,8 @@
 	name = Heath McCabe
 [push]
 	autoSetupRemote = true
+[fetch]
+	prune = true
 [init]
 	defaultBranch = main
 [alias]
@@ -12,4 +14,5 @@
 	co = checkout
 	rv = remote -v
 	rrr = reset --hard HEAD
+  pushf = push --force-with-lease
 
