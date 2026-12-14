@@ -30,20 +30,14 @@
     duf    # like df
     choose # like cut
     procs  # like ps
+    ttop
 
     # TUIs for stuff
     lazygit     # git ui
     lazydocker  # docker ui
 
-    # ghostty with a wrapper to add nixGL for graphics
-    # This is required for ghostty to run properly
-    (writeShellScriptBin "ghostty" ''
-      exec nixGL ${ghostty}/bin/ghostty "$@"
-    '')
-
-    # Custom prompt
-    # Config managed through dotfiles config dir
-    starship
+    # API Caller like Postman
+    bruno
   ];
 }
 

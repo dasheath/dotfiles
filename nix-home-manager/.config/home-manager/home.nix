@@ -3,7 +3,9 @@
 {
   imports = [
     ./modules/packages.nix
+    ./modules/vim.nix
   ];
+
   home.username = "heath";
   home.homeDirectory = "/home/heath";
   home.stateVersion = "26.05"; # Please read the comment before changing.
