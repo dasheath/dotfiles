@@ -4,6 +4,7 @@
   imports = [
     ./modules/packages.nix
     ./modules/vim.nix
+    ./modules/tmux.nix
   ];
 
   home.username = "heath";
