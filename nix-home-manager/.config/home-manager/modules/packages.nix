@@ -6,7 +6,6 @@
     stow
     curl
     gnumake
-    direnv
     tmux
     uv # python tooling
     clang # required for rust cargo
@@ -14,6 +13,7 @@
     # Devenv is a neat option for dev shells & project deps
     # See devenv.sh/getting-started/
     devenv
+    direnv
 
     # Yeah
     neovim
@@ -35,9 +35,6 @@
     # TUIs for stuff
     lazygit     # git ui
     lazydocker  # docker ui
-
-    # API Caller like Postman
-    bruno
   ];
 }
 

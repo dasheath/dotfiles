@@ -16,11 +16,6 @@ if command -v cargo > /dev/null ; then
   . "$HOME/.cargo/env"
 fi
 
-# Setup for starship
-# if command -v starship > /dev/null  ; then
-#  eval "$(starship init bash)"
-#fi
-
 # Setup for direnv
 if command -v direnv > /dev/null ; then
  eval "$(direnv hook bash)"

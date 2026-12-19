@@ -5,6 +5,7 @@
     ./modules/packages.nix
     ./modules/vim.nix
     ./modules/tmux.nix
+    ./modules/bruno.nix
   ];
 
   home.username = "heath";
